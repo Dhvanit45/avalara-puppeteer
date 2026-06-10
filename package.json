@@ -1,0 +1,13 @@
+{
+  "name": "avalara-puppeteer",
+  "version": "1.0.0",
+  "description": "Avalara automation service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "puppeteer": "^24.10.2"
+  }
+}
